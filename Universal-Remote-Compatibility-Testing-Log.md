@@ -1,5 +1,3 @@
-# Universal Remote Compatibility Testing Log
-
 Tested on Universal Remote 1.12-0.8.0
 
 In order to pass, ~9 representative blocks from the test mod must work:
